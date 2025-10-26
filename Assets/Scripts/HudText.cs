@@ -4,7 +4,7 @@ using UnityEngine;
 public class HudText : MonoBehaviour
 {
     public TMP_Text statsText;
-    public string title = "Stats"; // Change differently on two branches to force a merge conflict
+    public string title = "Status"; // Change differently on two branches to force a merge conflict
 
     public void SetStats(int health, int maxHealth, int coins)
     {
